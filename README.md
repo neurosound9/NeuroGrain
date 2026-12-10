@@ -1,6 +1,6 @@
 # NeuroGrain
 
-Granular sampler. A granular sampler in two versions built from one code base: NeuroGrainAudio (an effect on a track) and NeuroGrainMIDI (an instrument played from MIDI keys). Part of the Neuro Audio plugin family.
+Granular sampler. A granular sampler that works as an effect on a track. Part of the Neuro Audio plugin family.
 
 ![NeuroGrain](NeuroGrain-screenshot.png)
 
