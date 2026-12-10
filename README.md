@@ -13,5 +13,4 @@ Granular sampler. A granular sampler that works as an effect on a track. Part of
 ## Status
 
 - Windows 64-bit, VST3. Early release.
-- Native AAX for Pro Tools is planned (needs Avid developer signing).
 - The source code is not published.
